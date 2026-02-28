@@ -1,0 +1,13 @@
+# Vector DB storage
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# venv already in .idea
+# venv/
